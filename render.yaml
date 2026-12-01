@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: loan-rag-assistant
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false
+    healthCheckPath: /health
